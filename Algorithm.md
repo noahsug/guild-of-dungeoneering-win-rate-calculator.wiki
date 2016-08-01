@@ -1,5 +1,3 @@
-# Win Rate Algorithm
-
 To calculate win rate, we simulate thousands of games and return the average win rate. No heuristics or game expertise is used.
 
 A game simulation works as follows:
