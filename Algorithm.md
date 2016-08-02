@@ -1,4 +1,6 @@
-To calculate win rate, we simulate thousands of games and return the average win rate. The algorithm runs iteratively and can return a result at any time. No heuristics or expert game knowledge is used.
+To calculate win rate, we simulate thousands of games and return the average win rate. 
+
+The algorithm runs iteratively and can return a result at any time. No heuristics or expert game knowledge is used.
 
 Each game simulation works as follows:
 
