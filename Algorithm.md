@@ -2,9 +2,9 @@ To calculate win rate, we simulate thousands of games and return the average win
 
 Each game simulation works as follows:
 
-1. **Fix deck order and outcome of every random event.** Meaning we know exactly which cards will be drawn and discarded during the game.
+1. **Fix deck order and predetermine every random event.** Meaning we know exactly which cards will be drawn and discarded during the game.
 
-  * Predetermining every random outcome allows the simulation massively reduces the branching factor. Without it, the algorithm would takes hours to complete, rather than seconds.
+  * This massively reduces the branching factor. Without it, the algorithm would takes hours to complete, rather than seconds.
 
 2. **Brute force tree search every possible outcome to determine whether the player can win**. This is done by doing a depth first search, branching at each possible player move.
 
