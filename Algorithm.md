@@ -20,4 +20,4 @@ Each game simulation works as follows:
 
 **Cache game state.** Ensures we don't reanalyze the same situation twice. See [hasher.js](/noahsug/guild-of-dungeoneering-win-rate-calculator/blob/master/src/lib/solver/hasher.js).
 
-**Prune terrible moves.** A move is pruned after resulting in a player loss X times in a row (depending on game complexity).
+**Prune terrible moves.** A move is pruned after resulting in a player loss X times in a row, without ever having a win (depending on game complexity).
