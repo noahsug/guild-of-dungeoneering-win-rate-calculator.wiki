@@ -6,7 +6,7 @@ Each game simulation works as follows:
 
   * This massively reduces the branching factor. Without it, the algorithm would takes hours to complete, rather than seconds.
 
-2. **Brute force tree search every possible outcome to determine whether the player can win**. This is done by doing a depth first search, branching at each possible player move.
+2. **Tree search every possible outcome to determine whether the player can win**. This is done by doing a depth first search, branching at each possible player move.
 
   * This gives the player algorithm an unfair advantage, as it has perfect knowledge of what cards will be drawn and played. To counter balance this issue, we go to our next step.
 
